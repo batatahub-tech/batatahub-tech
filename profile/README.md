@@ -35,7 +35,7 @@ Aqui você vai encontrar libs e ferramentas com foco em:
 
 - 🌐 [Site oficial](https://batatahub.com)  
 - 🧑‍💻 [GitHub](https://github.com/batatahub-tech)  
-- 💬 Comunidade (https://github.com/orgs/batatahub-tech/discussions)
+- 💬 [Comunidade](https://github.com/orgs/batatahub-tech/discussions)
 - 📢 [Instagram](https://www.instagram.com/batatahub.tech)
 - 🔗 [LinkedIn](https://linkedin.com/company/batatahub)
 
